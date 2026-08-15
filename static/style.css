@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #eef2f6;
+  color: #2a2a2a;
+}
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.page-header .subtitle {
+  color: #5a6472;
+  font-size: 14px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #d7dee7;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(93, 109, 131, 0.08);
+}
+
+.section-title {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: #1f3659;
+}
+
+.text-block {
+  line-height: 1.7;
+  color: #4a5360;
+}
+
+.button,
+.button.small {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.button {
+  background: #3367d6;
+  color: #ffffff;
+}
+
+.button.secondary {
+  background: #f4f5f7;
+  color: #3d4a63;
+  border: 1px solid #ced7e1;
+}
+
+.button.small {
+  margin-top: 12px;
+}
+
+.form-box {
+  margin-top: 18px;
+}
+
+.form-box label {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.form-box input[type="radio"] {
+  margin-right: 10px;
+}
+
+.question {
+  margin-bottom: 20px;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e4e9ef;
+  background: #fafbfc;
+}
+
+.question p {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.option-item {
+  margin-bottom: 10px;
+}
+
+.option-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.option-item input[type="radio"] {
+  flex-shrink: 0;
+}
+
+.option-item:hover label {
+  background: #eef3fb;
+}
+
+.option-item input[type="radio"]:checked + span {
+  font-weight: 600;
+}
+
+.result {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #f0f7ef;
+  border: 1px solid #c5dec3;
+}
+
+.result-item {
+  padding: 14px;
+  border: 1px solid #e4e9ef;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  background: #ffffff;
+}
+
+.result-item strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.correct {
+  color: #1d7a3a;
+}
+
+.wrong {
+  color: #9d2d2d;
+}
+
+@media (max-width: 760px) {
+  .container {
+    padding: 14px;
+  }
+
+  .button,
+  .button.small {
+    width: 100%;
+    text-align: center;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

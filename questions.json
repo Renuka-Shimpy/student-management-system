@@ -1,0 +1,57 @@
+[
+  {
+    "id": "q1",
+    "text": "Which language is used to build this quiz app?",
+    "options": [
+      "Python",
+      "Java",
+      "C++",
+      "PHP"
+    ],
+    "answer": "Python"
+  },
+  {
+    "id": "q2",
+    "text": "Flask is a framework for which language?",
+    "options": [
+      "JavaScript",
+      "Python",
+      "Ruby",
+      "C#"
+    ],
+    "answer": "Python"
+  },
+  {
+    "id": "q3",
+    "text": "What is the correct HTML tag for a paragraph?",
+    "options": [
+      "<para>",
+      "<p>",
+      "<text>",
+      "<paragraph>"
+    ],
+    "answer": "<p>"
+  },
+  {
+    "id": "q4",
+    "text": "Which file stores the question data locally?",
+    "options": [
+      "quiz.json",
+      "data.json",
+      "questions.json",
+      "answers.json"
+    ],
+    "answer": "questions.json"
+  },
+  {
+    "id": "q5",
+    "text": "Which CSS property changes text color?",
+    "options": [
+      "font-size",
+      "color",
+      "padding",
+      "margin"
+    ],
+    "answer": "color"
+  }
+]

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Take Quiz</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <h1>Quiz Questions</h1>
+        <p class="subtitle">Read each question carefully and select one answer.</p>
+      </div>
+      <a class="button secondary" href="{{ url_for('index') }}">Home</a>
+    </div>
+
+    <div class="card">
+      <form method="post" class="form-box">
+        {% for question in questions %}
+          <div class="question">
+            <p><strong>{{ loop.index }}. {{ question.text }}</strong></p>
+            {% for option in question.options %}
+              <div class="option-item">
+                <label>
+                  <input type="radio" name="{{ question.id }}" value="{{ option }}">
+                  <span>{{ option }}</span>
+                </label>
+              </div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+        <button type="submit" class="button">Submit Quiz</button>
+      </form>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

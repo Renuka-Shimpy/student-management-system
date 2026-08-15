@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <h1>Simple Quiz App</h1>
+        <p class="subtitle">A beginner-friendly quiz application using Flask and local JSON data.</p>
+      </div>
+      <a class="button" href="{{ url_for('quiz') }}">Start Quiz</a>
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Welcome</h2>
+      <p class="text-block">This quiz application helps you practice with multiple-choice questions. The quiz stores questions locally in a JSON file, and the result page shows your score and correct answers.</p>
+      <div class="text-block" style="margin-top:16px;">
+        <p><strong>Total Questions:</strong> {{ total }}</p>
+        <p>Click the button to begin the quiz. Choose one answer for each question and submit when you are ready.</p>
+      </div>
+      <a class="button" href="{{ url_for('quiz') }}">Take the Quiz</a>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

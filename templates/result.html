@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quiz Result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <h1>Quiz Result</h1>
+        <p class="subtitle">Review your answers and see how many you got correct.</p>
+      </div>
+      <a class="button secondary" href="{{ url_for('index') }}">Home</a>
+    </div>
+
+    <div class="card">
+      <div class="result">
+        <p>Your score: <strong>{{ score }} / {{ total }}</strong></p>
+      </div>
+      {% for item in results %}
+        <div class="result-item">
+          <strong>{{ loop.index }}. {{ item.text }}</strong>
+          <p>You answered: <span class="{% if item.is_correct %}correct{% else %}wrong{% endif %}">{{ item.selected or 'No answer' }}</span></p>
+          <p>Correct answer: <strong>{{ item.correct }}</strong></p>
+        </div>
+      {% endfor %}
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:18px;">
+        <a class="button" href="{{ url_for('quiz') }}">Try Again</a>
+        <a class="button secondary" href="{{ url_for('index') }}">Back to Home</a>
+      </div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
